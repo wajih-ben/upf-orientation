@@ -1,0 +1,16 @@
+/* Styles specifically for the PDF export */
+
+.pdf-visible {
+  display: none;
+}
+
+@media print {
+  .pdf-visible {
+    display: flex !important;
+  }
+}
+
+/* We use a specialized class for html2canvas to pick up */
+[data-html2canvas-ignore] {
+  display: none !important;
+}
